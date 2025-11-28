@@ -1,0 +1,20 @@
+{
+    "books": [
+        {
+            "title": "book1",
+            "author": "author1",
+            "genre": "ediojc",
+            "pages": "250",
+            "date_added": "2025-11-21",
+            "pages_read": 0
+        },
+        {
+            "title": "book2",
+            "author": "author2",
+            "genre": "edcv",
+            "pages": "245",
+            "date_added": "2025-11-21",
+            "pages_read": 0
+        }
+    ]
+}
